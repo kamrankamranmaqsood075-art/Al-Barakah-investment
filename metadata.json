@@ -1,0 +1,6 @@
+{
+  "name": "Al Barakah Baraka Investment",
+  "description": "Mobile-first investment and revenue-backed advertising rewards platform featuring 20 VIP plans, referral commissions, JazzCash and Easypaisa deposit workflows, withdrawal management, customer support chat, and a full admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
